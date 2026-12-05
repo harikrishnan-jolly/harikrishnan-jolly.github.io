@@ -61,6 +61,8 @@ If you're looking for a technical writer who can walk into a complex, compliance
 - [How I Start a Document from Scratch: The POWER Framework](samples/documentation-development-lifecycle.html), my own methodology for approaching a new documentation project
 - [The Future Impact of AI on Technical Documentation](samples/ai-impact-on-technical-documentation.html), an opinion piece on AI's effect on the writer's role
 - [API Reference: Open-Meteo Forecast API](samples/open-meteo-api/reference.html), an OpenAPI reference tested against the live API, with a [Quickstart](samples/open-meteo-api/quickstart.html), a [case study](samples/open-meteo-api/case-study.html) and verified code samples
+- [Docs-as-Code Lab: Interactive Documentation Workflow](https://lovable.app), an interactive six-stage simulation demonstrating Git branching, Markdown authoring, PR peer review, automated CI/CD linting, and deployment—prototyped using AI-assisted workflows
+
 
 ## Core skills & expertise
 - **Documentation:** Installation Guides · Knowledge Base · API Reference · Developer Docs · UX Writing · In-App Help · User Manuals · Release Notes
